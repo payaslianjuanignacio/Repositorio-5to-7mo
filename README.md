@@ -4,6 +4,8 @@ Este trabajo lo conformamos los siguientes integrantes:
 
 - Facundo Emmanuel Barrios Rios
 
+- Thiago Zambianchi
+
 - Curso: 7mo 2da
 
 - Profesor: Gian Franco Denaro
